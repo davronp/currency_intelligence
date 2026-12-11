@@ -250,3 +250,4 @@
 {"base": "USD", "date": "2026-12-08", "rates": {"EUR": 0.922, "GBP": 0.76978, "NOK": 9.8612, "SEK": 10.3554}, "fetched_at": "2026-12-08T17:52:28.072439+00:00", "source": "https://api.frankfurter.app"}
 {"base": "USD", "date": "2026-12-09", "rates": {"EUR": 0.91912, "GBP": 0.76645, "NOK": 9.8373, "SEK": 10.3336}, "fetched_at": "2026-12-09T20:11:34.917146+00:00", "source": "https://api.frankfurter.app"}
 {"base": "USD", "date": "2026-12-10", "rates": {"EUR": 0.92123, "GBP": 0.76848, "NOK": 9.8093, "SEK": 10.3865}, "fetched_at": "2026-12-10T22:09:22.680169+00:00", "source": "https://api.frankfurter.app"}
+{"base": "USD", "date": "2026-12-11", "rates": {"EUR": 0.92421, "GBP": 0.77177, "NOK": 9.9131, "SEK": 10.4238}, "fetched_at": "2026-12-11T23:03:10.879271+00:00", "source": "https://api.frankfurter.app"}
